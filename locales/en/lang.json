@@ -292,7 +292,14 @@
     "type": "Type",
     "color": "Color",
     "chance": "Chance",
-    "remove": "Remove"
+    "remove": "Remove",
+    "navy": "Navy",
+    "burgundy": "Burgundy",
+    "teal": "Teal",
+    "forest": "Forest Green",
+    "brown": "Brown",
+    "bronze": "Bronze",
+    "ivory": "Ivory"
   },
   "fonts": {
     "type": "Font type",
