@@ -1,4 +1,6 @@
-# Armoria
+# Armoria — FreeTheSlave edition
+
+Maintained by FreeTheSlave. Based on the original Armoria by Azgaar.
 
 This repository hosts FreeTheSlave’s personal, noncommercial mirror of **Armoria**, the original heraldry generator and editor developed by [Azgaar](https://github.com/Azgaar).
 
